@@ -22,6 +22,8 @@ Suggestion : Always verify if a nil validation returns an explicit nil , in unit
 Issue : sql inputs are not sanitized 
 Description : sql inputs are not sanitized before used which can cause sql injection 
 Solution : use a prepare statement 
-Suggestion : use the defult db.prepare statement 
+Suggestion : use the defult db.prepare statement on each db call 
+
+
 
 
