@@ -17,5 +17,8 @@ Suggestion : create the interface as many times as needed in different files to 
 Issue : nil errors/values are not returned explicitly 
 Description : if a validation of type err/val !=nil returns false and the return value of the function returns the err or val
 Solution : if err or val has already proven to be nil , return explicitly a "nil" instead of err or val named variable 
+Suggestion : Always verify if a nil validation returns an explicit nil , in unit testing set nil explicitly as return value of a mock 
+
+
 
 
