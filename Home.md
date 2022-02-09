@@ -14,3 +14,8 @@ Description : interface types are defined into the struct files that implement t
 Solution : create interface types in the files who make use of this interfaces to avoid coupling of files 
 Suggestion : create the interface as many times as needed in different files to avoid depending on one file definition
 
+Issue : nil errors/values are not returned explicitly 
+Description : if a validation of type err/val !=nil returns false and the return value of the function returns the err or val
+Solution : if err or val has already proven to be nil , return explicitly a "nil" instead of err or val named variable 
+
+
